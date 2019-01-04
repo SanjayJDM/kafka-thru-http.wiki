@@ -77,7 +77,7 @@ go to Postman or Curl and check if the message can be sent to Topics. Remember t
 > 	"message":"hello from a http producer"
 > }'`
 
-![KAFKA NODE ](https://github.dev.global.tesco.org/yx74/KAFKA-NODE-REST/blob/master/HTTPProducer-Postman.png)
+![KAFKA NODE ](https://github.com/SanjayJDM/kafka-thru-http/blob/master/HTTPProducer-Postman.png)
 ***
 
 now run the http consumer:
@@ -91,7 +91,7 @@ To Check the consumer - go to Postman or Curl and retrieve the messages that was
 >   `-H 'cache-control: no-cache' \`
 >   `-H 'content-type: application/json' `
 
-![KAFKA NODE ](https://github.dev.global.tesco.org/yx74/KAFKA-NODE-REST/blob/master/HTTPConsumer-Postman.png)
+![KAFKA NODE ](https://github.com/SanjayJDM/kafka-thru-http/blob/master/HTTPConsumer-Postman.png)
 ***
 
 ### Implementing Callbacks / Webhook.
